@@ -19,7 +19,7 @@
 
 
 <img src="https://cdn.imageurlgenerator.com/uploads/98b40486-39dd-437f-b841-0c21a167bb14.gif" />
-<img src="https://cdn.discordapp.com/attachments/1456392141344473101/1585259748561780756/Untitled163_20261223123608.png?ex=6b2d03b0&is=6b2bb230&hm=d75b420836de98b1f0ea8550e99d81fd4f9c7c5aafa666a21b127068827d3388" />
+<img src="https://cdn.discordapp.com/attachments/1456392141344473101/1585260413849833602/Untitled163_20261223123849.png?ex=6b2d044f&is=6b2bb2cf&hm=fe5e258543702c089d8414b8e5a4008d1d4a7fea2ecf55b2a50517b5a7b00817" />
 
 <div align="center">
 
